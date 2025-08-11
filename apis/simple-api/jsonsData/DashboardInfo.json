@@ -1,0 +1,12 @@
+{
+    "dashboardData": {
+            "completedWorkouts": "1",
+            "remainingWorkouts": "6",
+            "totalWorkouts": "7",
+            "todayWorkouts": {
+                "title": "Full body workout",
+                "description": "A complete workout for the whole body",
+                "image": "https://picsum.photos/300/200"
+            }
+        }
+}

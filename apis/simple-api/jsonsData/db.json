@@ -1,0 +1,24 @@
+{
+    "libros": [
+        {
+            "id": 0,
+            "titulo": "1984",
+            "autor": "George Orwell",
+            "generos": [
+                "Distopía",
+                "Ciencia ficción",
+                "Política"
+            ]
+        },
+        {
+            "id": 1,
+            "titulo": "El Principito",
+            "autor": "Antoine de Saint-Exupéry",
+            "generos": [
+                "Fantasía",
+                "Aventura",
+                "Infantil"
+            ]
+        }
+    ]
+}

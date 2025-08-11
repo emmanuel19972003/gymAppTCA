@@ -1,0 +1,23 @@
+GET https://localhost:3000/books HTTP/1.1
+
+###
+GET http://localhost:80/books HTTP/1.1
+
+###
+GET http://localhost:80/books HTTP/1.1
+
+###
+GET https://localhost:3000/books/2 HTTP/1.1
+
+###
+GET https://localhost:3000/books/title/El%20Principito HTTP/1.1
+
+###
+POST https://localhost:3000/books  HTTP/1.1
+Content-Type: application/json
+
+{
+  "titulo": "El Principito",
+  "autor": "Antoine de Saint-Exupéry",
+  "generos": ["Fantasía", "Aventura", "Infantil"]
+}
