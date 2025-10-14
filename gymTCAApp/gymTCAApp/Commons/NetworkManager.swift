@@ -23,7 +23,6 @@ class NetworkManager {
     func fetchRawData(url: String) async throws -> Data {
         let (data, _) = try await URLSession.shared
             .data(from: URL(string: url)!)
-        print("-----------DATA-----------")
         return data
     }
     

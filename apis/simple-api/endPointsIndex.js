@@ -1,6 +1,8 @@
 //endPointsIndex
 import BooksApi from './apis/BooksApi.js';
 import GymDashboardApi from './apis/GymDashboardApi.js';
+import WorkoutInfoAPI from './apis/WorkoutInfoAPI.js';
+
 
 class EndPointsIndex {
 
@@ -13,6 +15,7 @@ class EndPointsIndex {
     simpleEndpoints() {
         const bookSetUp = new BooksApi(this.app);  
         const gymDashboardSetUp = new GymDashboardApi(this.app);
+        const workoutInfoSetUp = new WorkoutInfoAPI(this.app);
     }
 
     addEndpoint(method, path, handler) {

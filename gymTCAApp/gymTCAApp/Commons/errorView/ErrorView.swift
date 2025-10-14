@@ -50,7 +50,7 @@ struct ErrorView: View {
         }
         .frame(maxWidth: .infinity)
         .padding(.horizontal)
-        .background(.white.opacity(0.25))
+        .background(.gray.opacity(0.9))
     }
 }
 

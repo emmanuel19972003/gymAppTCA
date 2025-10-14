@@ -21,10 +21,12 @@ struct DashboardDataResponse: Codable {
 struct DashboardData: Codable {
     let completedWorkouts, remainingWorkouts, totalWorkouts: String?
     var todayWorkouts: TodayWorkouts?
+    var workoutLog: [WorkoutLogResponse]?
 }
 
 // MARK: - TodayWorkouts
 struct TodayWorkouts: Codable, Equatable {
     var title, description: String?
     var image: String?
+    var workoutID: String?
 }

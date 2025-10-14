@@ -11,7 +11,6 @@ import SwiftUI
 @Reducer
 struct MainDashboardReducer {
     
-    
     @ObservableState
     struct State: Equatable {
         var isLoading = false
@@ -21,6 +20,8 @@ struct MainDashboardReducer {
         var showError: Bool = false
         var todayInfo: TodayWorkouts? = nil
         var todayImage: UIImage? = nil
+        var path = StackState<WorkoutDetailsFeature.State>()
+        var workoutLog: [WorkoutLogEntity] = []
     }
     
     @Dependency(\.dashboardData) var dashboardData
@@ -32,6 +33,7 @@ struct MainDashboardReducer {
         case printSomeThing
         case hideError
         case updateImage(UIImage)
+        case path(StackActionOf<WorkoutDetailsFeature>)
     }
     
     var body: some ReducerOf<Self> {
@@ -59,6 +61,8 @@ struct MainDashboardReducer {
                 state.workoutCompleted = completed
                 state.workoutRemaining = remaining
                 state.totalWorkouts = totalWorkouts
+                state.workoutLog = setWorkoutLogs(workoutLogs: data.workoutLog)
+                
                 
                 return setWorkout(state: &state, data: data)
             case .showError:
@@ -75,16 +79,30 @@ struct MainDashboardReducer {
             case .printSomeThing:
                 print("si wenas")
                 return .none
+            case .path:
+                return .none
             }
             
         }
+        .forEach(\.path, action: \.path) {
+            WorkoutDetailsFeature()
+        }
+    }
+    
+    func setWorkoutLogs(workoutLogs: [WorkoutLogResponse]?) -> [WorkoutLogEntity] {
+        guard let logs = workoutLogs else {return []}
+        let fixWorkout = logs.map {
+            $0.workoutIdentifiable()
+        }
+        return fixWorkout
     }
     
     func setWorkout(state: inout MainDashboardReducer.State, data: DashboardData) ->  Effect<MainDashboardReducer.Action>{
         if let todayTitle = data.todayWorkouts?.title,
            let todayDescription = data.todayWorkouts?.description,
+           let todayId = data.todayWorkouts?.workoutID,
            let imageLink = data.todayWorkouts?.image {
-            let fullData = TodayWorkouts(title: todayTitle, description: todayDescription)
+            let fullData = TodayWorkouts(title: todayTitle, description: todayDescription, workoutID: todayId)
             state.todayInfo = fullData
             return .run { send in
                 do {

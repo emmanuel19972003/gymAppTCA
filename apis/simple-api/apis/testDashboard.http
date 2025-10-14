@@ -1,2 +1,8 @@
 ### 
 GET http://localhost:80/DashboardInfo HTTP/1.1
+
+###
+GET https://localhost:3000/workouts/id/fullBody HTTP/1.1
+
+###
+GET http://localhost:80//workouts/id/fullBody HTTP/1.1

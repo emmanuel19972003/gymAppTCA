@@ -1,12 +1,45 @@
 {
     "dashboardData": {
-            "completedWorkouts": "1",
-            "remainingWorkouts": "6",
-            "totalWorkouts": "7",
-            "todayWorkouts": {
-                "title": "Full body workout",
-                "description": "A complete workout for the whole body",
-                "image": "https://picsum.photos/300/200"
+        "completedWorkouts": "1",
+        "remainingWorkouts": "6",
+        "totalWorkouts": "7",
+        "todayWorkouts": {
+            "title": "Full body workout",
+            "description": "A complete workout for the whole body",
+            "image": "https://picsum.photos/300/200",
+            "workoutID": "fullBody"
+        },
+        "workoutLog": [
+            {
+                "icon": "dumbbell",
+                "title": "bicep curls",
+                "subTitle": "12-22-2023",
+                "linkData": ""
+            },
+            {
+                "icon": "bone",
+                "title": "Squats",
+                "subTitle": "12-21-2023",
+                "linkData": ""
+            },
+            {
+                "icon": "heart",
+                "title": "Cardio",
+                "subTitle": "12-23-2023",
+                "linkData": ""
+            },
+            {
+                "icon": "wave",
+                "title": "Relaxation",
+                "subTitle": "12-24-2023",
+                "linkData": ""
+            },
+            {
+                "icon": "error",
+                "title": "Plank",
+                "subTitle": "12-25-2023",
+                "linkData": ""
             }
-        }
+        ]
+    }
 }

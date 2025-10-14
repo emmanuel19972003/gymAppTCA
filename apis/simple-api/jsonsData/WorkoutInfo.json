@@ -1,0 +1,94 @@
+{
+    "workoutInfo": [
+        {
+            "id": "fullBody",
+            "titulo": "Full Body Workout",
+            "descripcion": "A complete workout for the whole body",
+            "imagen": "https://picsum.photos/300/200",
+            "exercises": [
+                {
+                    "icon": "dumbbell",
+                    "title": "bicep curls",
+                    "subTitle": "3 sets - 12 reps",
+                    "linkData" : ""
+                },
+                {
+                    "icon": "bone",
+                    "title": "Squats",
+                    "subTitle": "3 sets - 15 reps",
+                    "linkData" : ""
+                },
+                {
+                    "icon": "heart",
+                    "title": "Cardio",
+                    "subTitle": "3 sets - 1 reps",
+                    "linkData" : ""
+                },
+                {
+                    "icon": "wave",
+                    "title": "Relaxation",
+                    "subTitle": "1 sets - 1 reps",
+                    "linkData" : ""
+                },
+                {
+                    "icon": "error",
+                    "title": "Plank",
+                    "subTitle": "3 sets - 1 reps",
+                    "linkData" : ""
+                }
+            ]
+        },
+        {
+            "id": "upperBody",
+            "titulo": "Upper Body Workout",
+            "descripcion": "A focused workout for the upper body",
+            "imagen": "https://picsum.photos/300/200",
+            "excercises": [
+                {
+                    "icon": "dumbbell",
+                    "title": "Squats",
+                    "subTitle": "3 sets - 12 reps",
+                    "linkData" : ""
+                },
+                {
+                    "icon": "dumbbell",
+                    "title": "Squats",
+                    "subTitle": "3 sets - 12 reps",
+                    "linkData" : ""
+                }
+            ]
+        },
+        {
+            "id": "legworkout",
+            "titulo": "A Lower Body Workout",
+            "descripcion": "A complete workout for the lower body",
+            "imagen": "https://picsum.photos/300/200",
+            "excercises": [
+                {
+                    "icon": "dumbbell",
+                    "title": "Squats",
+                    "subTitle": "3 sets - 12 reps",
+                    "linkData" : ""
+                },
+                {
+                    "icon": "bone",
+                    "title": "bulgarian split squats",
+                    "subTitle": "3 sets - 12 reps",
+                    "linkData" : ""
+                },
+                {
+                    "icon": "bone",
+                    "title": "Front squats",
+                    "subTitle": "3 sets - 12 reps",
+                    "linkData" : ""
+                },
+                {
+                    "icon": "wave",
+                    "title": "Relaxation",
+                    "subTitle": "3 sets - 12 reps",
+                    "linkData" : ""
+                }
+            ]
+        }
+    ]
+}
